@@ -1,0 +1,20 @@
+{
+  "name": "trabajo-typescript",
+  "version": "1.0.0",
+  "description": "Ejercicios de lógica backend en TypeScript",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "npx ts-node src/calculadora.ts",
+    "producto": "npx ts-node src/producto.ts",
+    "usuario": "npx ts-node src/usuario.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "ts-node": "^10.9.2",
+    "@types/node": "^20.11.0"
+  }
+}
